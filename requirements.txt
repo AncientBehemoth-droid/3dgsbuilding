@@ -1,0 +1,9 @@
+torch>=2.1
+torchvision
+numpy>=1.24
+scipy
+Pillow>=10
+plyfile
+tqdm
+lpips
+opencv-python-headless
